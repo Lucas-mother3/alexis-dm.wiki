@@ -1,0 +1,10 @@
+- **Question 1:** Does it work in *this distribution*?
+  - **Answer:** Check the sidebar and check if your distro was in the list. 
+- **Question 2:** Does it work in desktop distributions? 
+  - **Answer:** Short answer, no. Long answer, it was designed for mobile phones and most desktop environments for computers has a desktop manager included in their metapackages. However, if you use window managers, I guess it's useful, if you bother modifying the script. 
+- **Question 3:** Does it run *this DE or WM*? 
+  - **Answer:** Theoretically all will work since, it's a bash script! 
+- **Question 4:** Does it have dependencies? 
+  - **Answer:** Two things: a shell and `curl`, which is optional and only used for downloading the GPLv3 license. 
+- **Question 5:** Does Donkey Kong: Barrel Blast lose your virginity? 
+  - **Answer:** Yes, and this is off topic. 
