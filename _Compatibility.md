@@ -1,0 +1,1 @@
+This page will discuss about this script's compatibility with various Linux environments. 
