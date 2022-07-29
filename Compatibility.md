@@ -1,4 +1,15 @@
 This page will discuss about this script's compatibility with various Linux environments.
 
-- [Ubuntu](https://github.com/Lucas-mother3/alexis-dm/wiki/Ubuntu)
+- [Arch Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Arch-Linux)
+- [Alpine Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Alpine-Linux)
+- [BlackBox] (https://github.com/Lucas-mother3/alexis-dm/wiki/BlackBox)
+- [CentOS](https://github.com/Lucas-mother3/alexis-dm/wiki/CentOS) 
+- [Debian](https://github.com/Lucas-mother3/alexis-dm/wiki/Debian)
+- [Fedora](https://github.com/Lucas-mother3/alexis-dm/wiki/Fedora) 
+- [Gentoo](https://github.com/Lucas-mother3/alexis-dm/wiki/Gentoo) 
+- [Kali Linux (the script kiddie Linux)](https://github.com/Lucas-mother3/alexis-dm/wiki/Kali-Linux) 
+- [Manjaro](https://github.com/Lucas-mother3/alexis-dm/wiki/Manjaro) 
+- [OpenSUSE](https://github.com/Lucas-mother3/alexis-dm/wiki/OpenSUSE)
 - [Termux](https://github.com/Lucas-mother3/alexis-dm/wiki/Termux)
+- [Ubuntu](https://github.com/Lucas-mother3/alexis-dm/wiki/Ubuntu)
+- [Void Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Void-Linux)
