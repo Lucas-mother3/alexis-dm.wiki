@@ -1,1 +1,0 @@
-- [Ubuntu](https://github.com/Lucas-mother3/alexis-dm/wiki/Ubuntu)
