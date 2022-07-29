@@ -2,7 +2,7 @@ This page will discuss about this script's compatibility with various Linux envi
 
 - [Arch Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Arch-Linux)
 - [Alpine Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Alpine-Linux)
-- [BlackBox] (https://github.com/Lucas-mother3/alexis-dm/wiki/BlackBox)
+- [BlackBox](https://github.com/Lucas-mother3/alexis-dm/wiki/BlackBox)
 - [CentOS](https://github.com/Lucas-mother3/alexis-dm/wiki/CentOS) 
 - [Debian](https://github.com/Lucas-mother3/alexis-dm/wiki/Debian)
 - [Fedora](https://github.com/Lucas-mother3/alexis-dm/wiki/Fedora) 
