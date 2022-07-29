@@ -3,6 +3,7 @@
 - [License](https://github.com/Lucas-mother3/alexis-dm/wiki/License)
 - [Home](https://github.com/Lucas-mother3/alexis-dm/wiki)
 - [How it exactly works](https://github.com/Lucas-mother3/alexis-dm/wiki/How-it-exactly-works)
+- [FAQs](https://github.com/Lucas-mother3/alexis-dm/wiki/FAQs)
 - [Current bugs](https://github.com/Lucas-mother3/alexis-dm/wiki/Current-bugs)
 - [Compatibility](https://github.com/Lucas-mother3/alexis-dm/wiki/Compatibility)
   - [Arch Linux](https://github.com/Lucas-mother3/alexis-dm/wiki/Arch-Linux)
